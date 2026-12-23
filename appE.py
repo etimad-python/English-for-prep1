@@ -3,12 +3,13 @@ from PIL import Image
 from google import genai
 
 # استدعاء ملفات الوحدات الست للمنهج المصري (الترم الأول)
-from unit1 import UNIT_1_DATA
-from unit2 import UNIT_2_DATA
-from unit3 import UNIT_3_DATA
-from unit4 import UNIT_4_DATA
-from unit5 import UNIT_5_DATA
-from unit6 import UNIT_6_DATA
+from unit1E import UNIT_1_DATA
+from unit2E import UNIT_2_DATA
+from unit3E import UNIT_3_DATA
+from unit4E import UNIT_4_DATA
+from unit5E import UNIT_5_DATA
+from unit6E import UNIT_6_DATA
+from storyE import STORY_DATA
 
 st.set_page_config(
     page_title="منصة أ/ اعتماد متولي - اللغة الإنجليزية (أولى إعدادي)",
