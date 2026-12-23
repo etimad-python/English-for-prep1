@@ -85,7 +85,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # أكواد التفعيل الصالحة
-VALID_CODES = [str(code).strip().upper() for code in st.secrets.get("valid_codes", {}).keys()]
+VALID_CODES = [str(code).strip().upper() for code in st.secrets.get("VALID_CODES", [])]
 
 if "is_subscribed" not in st.session_state:
     st.session_state.is_subscribed = False
