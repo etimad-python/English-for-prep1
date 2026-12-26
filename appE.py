@@ -1,4 +1,22 @@
 import streamlit as st
+st.markdown("""
+    <style>
+    /* تكبير خط الاختيارات بجميع صيغ Streamlit */
+    div[data-testid="stRadio"] p,
+    div[role="radiogroup"] label p,
+    label[data-baseweb="radio"] div {
+        font-size: 24px !important;
+        font-weight: bold !important;
+        line-height: 1.8 !important;
+    }
+
+    /* ضبط المحاذاة من اليمين لليسار */
+    div[data-testid="stRadio"] {
+        direction: rtl;
+        text-align: right;
+    }
+    </style>
+""", unsafe_allow_html=True)
 from PIL import Image
 from google import genai
 
